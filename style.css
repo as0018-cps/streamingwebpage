@@ -1,0 +1,216 @@
+/* General Body Styles */
+body {
+    background-color: #141414;
+    color: #fff;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+/* Header/Navbar Styling */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    background-color: rgba(20, 20, 20, 0.8);
+    z-index: 100;
+    transition: background-color 0.3s;
+}
+.header:hover {
+    background-color: #141414;
+}
+.logo {
+    height: 35px;
+}
+.header-left {
+    display: flex;
+    align-items: center;
+}
+.header-left nav ul {
+    display: flex;
+    list-style: none;
+    margin-left: 20px;
+}
+.header-left nav ul li {
+    margin-right: 20px;
+}
+.header-left nav ul li a {
+    color: #e5e5e5;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+.header-left nav ul li a:hover {
+    color: #b3b3b3;
+}
+.header-right {
+    display: flex;
+    align-items: center;
+}
+.header-right i {
+    margin-left: 20px;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+.profile-img {
+    height: 32px;
+    width: 32px;
+    border-radius: 4px;
+    margin-left: 20px;
+    cursor: pointer;
+}
+/* Hero Section Styling */
+.hero {
+    height: 90vh;
+    background-image: linear-gradient(to top, rgba(20, 20, 20, 1) 0%, rgba(20, 20, 20, 0) 20%), url('images/hero-background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    padding: 0 50px;
+}
+.hero-content {
+    max-width: 600px;
+    animation: fadeIn 1s ease-in-out;
+}
+.hero-title {
+    font-size: 4rem;
+    margin-bottom: 20px;
+    font-family: 'Bebas Neue', sans-serif;
+}
+.hero-description {
+    font-size: 1.2rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+.hero-buttons .btn {
+    padding: 10px 25px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out; /* Modified */
+}
+/* Added: Button hover effect */
+.hero-buttons .btn:hover {
+    transform: scale(1.05);
+}
+.btn-play {
+    background-color: #fff;
+    color: #000;
+}
+.btn-info {
+    background-color: rgba(109, 109, 110, 0.7);
+    color: #fff;
+}
+/* Movie List / Carousel Styling */
+.movie-list-container {
+    padding: 20px 50px;
+}
+.list-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+.movie-list {
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 15px;
+}
+.movie-item {
+    flex: 0 0 auto;
+    width: 250px;
+    height: 375px;
+    margin-right: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.movie-item:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+    box-shadow: 0px 0px 15px rgba(255, 255, 255, 0.3);
+}
+.movie-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header-left nav {
+        display: none;
+    }
+    .hero {
+        padding: 0 20px;
+    }
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    .movie-list-container {
+        padding: 20px;
+    }
+    .movie-item {
+        width: 180px;
+        height: 270px;
+    }
+}
+
+/* Footer Styling */
+.footer {
+    padding: 50px 15%;
+    color: #757575;
+    border-top: 6px solid #333;
+}
+.footer p {
+    margin-bottom: 30px;
+}
+.footer .footer-cols {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+.footer ul {
+    list-style: none;
+    padding: 0;
+}
+.footer ul li {
+    margin-bottom: 15px;
+}
+.footer ul li a {
+    color: #757575;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+/* Keyframes for Hero Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Custom Scrollbar Styling */
+.movie-list::-webkit-scrollbar {
+    height: 8px;
+}
+.movie-list::-webkit-scrollbar-track {
+    background: #222;
+    border-radius: 4px;
+}
+.movie-list::-webkit-scrollbar-thumb {
+    background: #555;
+    border-radius: 4px;
+}
+.movie-list::-webkit-scrollbar-thumb:hover {
+    background: #E50914;
+}
